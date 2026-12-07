@@ -19,6 +19,7 @@ In Colab, choose **Runtime → Change runtime type → GPU** before running a no
 | ML3 | 07-clip | [clip_zero_shot.ipynb](ml3/07-clip/clip_zero_shot.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sa-ai-olympiad/course-notebooks/blob/main/ml3/07-clip/clip_zero_shot.ipynb) |
 | ML3 | 08-gans | [dcgan_fashion.ipynb](ml3/08-gans/dcgan_fashion.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sa-ai-olympiad/course-notebooks/blob/main/ml3/08-gans/dcgan_fashion.ipynb) |
 | ML3 | 09-diffusion | [ddpm_fashion.ipynb](ml3/09-diffusion/ddpm_fashion.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sa-ai-olympiad/course-notebooks/blob/main/ml3/09-diffusion/ddpm_fashion.ipynb) |
+| START | 03-colab-and-kaggle | [hello_gpu.ipynb](start/03-colab-and-kaggle/hello_gpu.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sa-ai-olympiad/course-notebooks/blob/main/start/03-colab-and-kaggle/hello_gpu.ipynb) |
 
 ## Licence
 
